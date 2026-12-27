@@ -1,0 +1,12 @@
+/.lake/
+/lake-manifest.json
+*.olean
+*.ilean
+*.trace
+__pycache__/
+*.py[cod]
+/.vscode/
+/.idea/
+/check-local.ps1
+.DS_Store
+Thumbs.db

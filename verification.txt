@@ -1,0 +1,154 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+All local modules checked with lean -DwarningAsError=true.
+Dependency target: mathlib v4.33.1 (see lakefile-mathlib.toml).
+No placeholder declarations found in local Lean sources.
+54 modules. SHA-256 of source bytes:
+
+82d602f230b0410932c0162c91dc13225a2f944f3d72f6565a60a21d18c64797  Audit.lean
+cc4d307f26a7505876bf37bfa8bec21d8e964608b61bf2d564ddf70b98e2b542  Han/Girth.lean
+13d593ede35e374e427476664e1aa200303aaa345e8aa35f212b6b20ee3102eb  Han/Projection.lean
+38ba5c3e401388e6ebe20f6562c2b7d50c23d08c07bb92713054e6896db77685  Han/Radical.lean
+f96a19ded0c18d34119397e1627e1d9b64c69675aa9e3b4d9c1f5b90079d4399  Han/Recurrence.lean
+31304b3b93e80a96e46ca9a9b90902a0515f12ad81647553882272668760555d  Han/Transfer.lean
+b21415027f2d5cb5d3b180bdee4e47075568a99875539665129d03790a0f045f  Han.lean
+02b9190ee11d752954402a770d357f6c932dd1ba895fcbdecfac28e64c7418c7  WithMathlib/Assembly.lean
+f1c38ba802d58e4c69e91b8628d7760863fc4620e79bf3cd8f34bf1b7a430801  WithMathlib/Balance.lean
+3130a72b462bbdd12dac8fd3785eb668cf6c2fac8101b480a9acd017bcb7f71b  WithMathlib/BaseChange.lean
+63d3c3448b826a0074b6a73146e7782989f19b3ef2ae461ef2ef782eded5e80a  WithMathlib/Bridge.lean
+bd9e8487b480e9515e5c072e726c1307c67b435be12b9d174a6f804ded676bde  WithMathlib/Canonical.lean
+3cf5a4748e6e2d38c6587556fc0a4c9f0a3ca36c5a6dc49e847e98c91de3d90e  WithMathlib/Coefficients.lean
+f12388c2fde2cb2e11f93a4150b8f5838bd9d212d6d580a54acc28ea275d8a3d  WithMathlib/Coinvariants.lean
+26ec5cb87d3555606bbff527f527b6dc88137e37710aae9ca1c0c4f85f3c6da6  WithMathlib/Concrete.lean
+0ce3f6300307aaa3695a8944263878db58154c4f3051a86b300b2d05924c811a  WithMathlib/Connective.lean
+26c77a00802d6af44405e3824dd204ae8afc8343f61ba30a83685615e0e6f40e  WithMathlib/ConnectiveFunctor.lean
+cd4d93672a17682bda1bf2e4f615dc6e2c7f5619b084dc79104a87a96a695f86  WithMathlib/Corner.lean
+0c7df6eeef08f1488801b8bb987c1820c14e59474f04ab2132e01ec205b33d67  WithMathlib/DerivedCriterion.lean
+805fd337454a6f91fea2ac8529841a0f50f9a80fc7cfeac2a1b6ea2556e394e7  WithMathlib/DerivedDetection.lean
+a2b6545e0101d908362b6998f9004d4c5561ab6ed13c35e986c043ea26b77882  WithMathlib/DerivedExact.lean
+16b94a00856debae1b746d6c870f9064b24c4e6e56b82abc2f2036cb60f86383  WithMathlib/DerivedTower.lean
+71fdd9e14a2581e2bc3c8e24a24ee7fadaf691678c6cbe32f93cd38aba681107  WithMathlib/Dimension.lean
+1bf9fdb6d7b0bbf1a1ba30eecb888851dc13c47e27c76363485833bf19b57e82  WithMathlib/Directed.lean
+d5498d00691c0728562bc9fb309dd01fa3a63beca668c64abfc87257faff3fda  WithMathlib/DirectedHH.lean
+1b46a34c78b396049e89add7e151573b2ca513b79b9e13faa4223d57a8d4eee7  WithMathlib/Encoding.lean
+af992f2fe4daa8d15d42ead41f8892afbd865b33a704b09a49179136054fad3e  WithMathlib/Final.lean
+1a2014f5f1d67e50ada1ec9dad64ea5b2977fe26d5c116906307457f73274de8  WithMathlib/Finiteness.lean
+44c9aa317c0c7af984611767a70d062d5a9fd94a46177bdfe0cb343cdff4986c  WithMathlib/Frame.lean
+ca4ac55265ca4e941ab4d24ff4c74dc67a67274f58ceb1915b8c3774448a164f  WithMathlib/Hochschild.lean
+014b8e34813ab067f7d1c207f636cb67654c4f8ea7c6cbd5fd37d9c544db3c32  WithMathlib/Horseshoe.lean
+0b38b1db1887b8d3c7031891e188b17191a22783c96594bdf68c97eb55e2036e  WithMathlib/HorseshoeColumn.lean
+e4a180b80891bfbf417e4ae3b05ecec8bb9ca7648237f5bffddb62132e4482f8  WithMathlib/HorseshoeCover.lean
+9d0ce4d520c73863263cdaccf7aacf1896a8799e1c2e882e29776b7ac894bbf0  WithMathlib/HorseshoeData.lean
+b936bf1741c1c2131be5c0a6bef593da30c3376b8bd735363cf00513447fb7db  WithMathlib/Jacobson.lean
+7b9a6b5cc0ce974463d3c660a86448144ea619ad790da33e4a6b7cdab19e5fbd  WithMathlib/Line.lean
+4bbc3b0f297e1ea7b840dab89dbc7323c3d285b4d2d11166ad091dc21e471e38  WithMathlib/LineRadical.lean
+d9455d2c078c0aeb4aeae9eeb3da403590cf1465c7b86e660599f70e0e149723  WithMathlib/LineRank.lean
+8ebc68995dadc88520563596e1e74039e21945641f547289afbdd6ba7f90ca5e  WithMathlib/MixedQuotient.lean
+1d7f37b4abbb4655701f3bb4797db605d0f85c459c3cb6e7bf48180a292ee744  WithMathlib/Projective.lean
+449d96b0db7360303f3487fe04753baa00efdac27b8b32bdf16352107b7d3125  WithMathlib/Quiver.lean
+8a12ad006737d2d9713206b4265f4610efa70e306e52b38234bf77e9fe506ee2  WithMathlib/Realisation.lean
+0d6128e1cd9e06c7493c09632b2d08c001ba7e7a09ac43f6b9b304223a73ab2e  WithMathlib/Resolving.lean
+a622d1658fe7dce5e934bebdadc1f6990df00c3ed86b96a9a0b8e2f349f30f6d  WithMathlib/Restrictions.lean
+a942839080b58a9a405867db06e767b1ed9f9be721298c7ec0a923a748f2f078  WithMathlib/SplitTriangle.lean
+8880f8c31da34e63f9944053ba19d10711bbb0247dc8ff85dcf471c0c4984fd7  WithMathlib/TensorResolution.lean
+738993b3c7d78268ec1872edd3e67e7439a1bc01f3845fe34b92016d216b05bb  WithMathlib/Tower.lean
+b388edf7851b2396cb82889031433b3c55f6f2ecef9e4769f1f191a172fbcdfe  WithMathlib/Triangular.lean
+5d46914b1d8962a5c5023eefb08721366de2adea7585a83d1b5c533a0fece674  WithMathlib/TriangularBlocks.lean
+f2dabba644cde7942f62a304b00f75ed7c94e93a35781838eef712b4eeddca58  WithMathlib/TriangularCoinvariants.lean
+12bfea1776caac1f267dd0c9226a7fcf3e1f75e8031738d848f7ff29a241043e  WithMathlib/TriangularProjective.lean
+129cf609b95cdb67789219852dcb79b6c08b3c1fe8eafb90cdc73aad729c03b5  WithMathlib/UnitSplit.lean
+18ec6c7fec1a6f40e7f2a79c0099a1dd1309ca44d01b3f08a234c1f51c9fdc2c  WithMathlib/UpperVanishing.lean
+adf3475f5eb16d58157a25001292b8156f92f63f1c9e98368a6eb61f1571feca  WithMathlib.lean
+
+Lean #print axioms output
+'Han.Projection.Witness.idempotent' does not depend on any axioms
+'Han.Projection.Witness.P_ne_zero' does not depend on any axioms
+'Han.Projection.Witness.P_invisible' does not depend on any axioms
+'Han.Projection.Witness.sandwich' does not depend on any axioms
+'Han.Projection.Witness.powers_live' does not depend on any axioms
+'Han.Projection.Witness.powers_invisible' depends on axioms: [propext]
+'Han.Recurrence.Setup.decompose' does not depend on any axioms
+'Han.Recurrence.Setup.torUnbounded' depends on axioms: [propext, Quot.sound]
+'Han.Recurrence.Setup.hhPositive' depends on axioms: [propext, Quot.sound]
+'Han.reduceHan' depends on axioms: [propext, Quot.sound]
+'Han.noUniformTorBound' depends on axioms: [propext, Quot.sound]
+'Han.Line.projective_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Line.augmentation_zero_bijective' depends on axioms: [propext, Quot.sound]
+'Han.Encoding.act_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.act_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.ideal_square_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.quotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.finrank_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.pure_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.tensor_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.induced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.pure_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.pure_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Encoding.boundary_right' depends on axioms: [propext, Quot.sound]
+'Han.Quiver.directed_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Line.jacobson_ext_pow_nine_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Quiver.liftPointEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Quiver.liftPoint_inequivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Quiver.complete_primitive_liftPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Quiver.gabriel_girth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Coinvariants.tensor_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Dimension.projectiveDimension_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Coefficients.shortExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Coefficients.hh_comp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Hochschild.HH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Bridge.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.finite_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.conditional_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Horseshoe.kernel_shortExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Horseshoe.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Horseshoe.Column.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.horseshoe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.horseshoe_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.horseshoe_range_eq_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Bridge.homological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Bridge.coefficientExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Bridge.vanish_of_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Resolving.System.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Resolving.System.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.diagonal_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.gap_projective_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.projective_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.coinvariants_map_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.blockEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.blockEquiv_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.directSumEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.coinvariants_zero_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.directed_HH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Quiver.line_ranked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Quiver.line_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Triangular.line_HH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.splitTriangleIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Coefficients.splitIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.map_unitRetraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Coefficients.splitIsoOfUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.connective_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.preservesConnective_leftAdjoint_mapDerivedCategory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.isZero_iff_homology' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.exists_nonzero_homology' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.shiftHomology' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Tower.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Tower.graded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Tower.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Tower.trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Tower.Model.iter_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Tower.Model.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Tower.Model.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Tower.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Tower.trace_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Realisation.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Realisation.Input.conclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Restrictions.restrict_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Restrictions.projection_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Restrictions.mixedQuotientIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Restrictions.derivedMixedQuotientIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Restrictions.derivedMixedQuotientIso_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Canonical.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Canonical.unit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Realisation.baseArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.Realisation.inputOfBaseArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.derived_counterexample_if' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Han.canonical_counterexample_if' depends on axioms: [propext, Classical.choice, Quot.sound]
