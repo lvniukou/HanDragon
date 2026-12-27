@@ -6,11 +6,11 @@
 
 ## 先看主定理
 
-建议从 `WithMathlib/Realisation.lean` 的 `Han.canonical_counterexample_if` 开始读。它对实际的平方零扩张 $A=S\ltimes M$ 给出如下蕴含式。设 $J=\ker(A\to S)$，下文用 $\operatorname{rad}$ 表示 Jacobson 根。若该定理列出的基代数、投影核、函子和比较条件成立，则
+建议从 `WithMathlib/Realisation.lean` 的 `Han.canonical_counterexample_if` 开始读。它对实际的平方零扩张 $A=S\ltimes M$ 给出如下蕴含式。设 $J=\ker(A\to S)$，下文用 $\mathrm{rad}$ 表示 Jacobson 根。若该定理列出的基代数、投影核、函子和比较条件成立，则
 
 $$
-\dim_k A<\infty,\qquad \operatorname{pd}_A(A/J)=\infty,\qquad
-\operatorname{l.gldim}(A)=\infty,\qquad HH_n(A)=0\quad(n>0).
+\dim_k A<\infty,\qquad \mathrm{pd}_A(A/J)=\infty,\qquad
+\mathrm{l.gldim}(A)=\infty,\qquad HH_n(A)=0\quad(n>0).
 $$
 
 核心区别在于，代码现在能证明下表的结论，但还没有给出主定理所需的全部对象。
@@ -39,7 +39,7 @@ $$
 
 ### 2. 一次分裂怎样产生无界次数
 
-记 $G$ 为沿截面 $S\to A$ 限制右作用的函子，$R$ 为沿投影 $A\to S$ 限制左作用的函子。`Restrictions.lean` 已定义这两个非交换限制函子并证明其正合性。把它们逐次提升到导出范畴后，设 $L\dashv R$，令 $F=L\circ G$，并写
+记 $G$ 为沿截面 $S\to A$ 限制右作用的函子，记 $R$ 为沿投影 $A\to S$ 限制左作用的函子。`Restrictions.lean` 已定义这两个非交换限制函子并证明其正合性。把它们逐次提升到导出范畴后，设 $L\dashv R$，令 $F=L\circ G$，并写
 
 $$
 X=F(A),\qquad Y=F(A/J),\qquad Z=F(J).
@@ -51,7 +51,7 @@ $$
 T^nY\simeq T^nX\oplus(T^{n+1}Y)[1].
 $$
 
-`Tower.lean` 和 `DerivedTower.lean` 中的 $T$ 是作用在实际双模导出范畴上的加性自函子，要求与移位交换。若 $H^{-j}(T^nX)\ne0$，则 $H^{-(j+n)}(Y)\ne0$。这里用上同调编号 $H^{-j}=H_j$，也覆盖 $j=0$。在迹函子下重复计算，配合连通性与正幂的迹消失，得到两端系数同调的消失。最后分别用投射维数判据和马蹄引理完成两条结论。
+`Tower.lean` 和 `DerivedTower.lean` 中的 $T$ 是作用在实际双模导出范畴上的加性自函子，要求与移位交换。若 $H^{-j}(T^nX)\ne0$，则 $H^{-(j+n)}(Y)\ne0$。这里用上同调编号 $H^{-j}=H_j$，也覆盖 $j=0$。对迹函子作同样的计算，配合连通性与正幂的迹消失，得到系数为 $J$ 和 $A/J$ 的两项 Hochschild 同调在正次数消失。最后分别用投射维数判据和马蹄引理完成两条结论。
 
 ### 3. 哪些输入仍未证明
 
@@ -71,31 +71,64 @@ $$
 
 ## 有限代数部分的文件索引
 
-给定域 $k$、含幺结合 $k$ 代数 $B$，以及集中于 $0,\ldots,d$ 的有限复形 $Q$。每一项是左右作用相容的 $B$ 双模。微分为 $\delta_i:Q_{i+1}\to Q_i$。在代码里 `i.succ` 与 `i.castSucc` 分别表示相邻两个顶点。
+给定域 $k$、含幺结合 $k$ 代数 $B$，以及集中于 $0,\ldots,d$ 的有限复形 $Q$。每一项是左右作用相容的 $B$ 双模。微分为 $\delta_i:Q_{i+1}\to Q_i$。在代码里 `i.succ` 与 `i.castSucc` 分别表示相邻两个顶点。以下文件均位于 [WithMathlib](WithMathlib/) 目录。
 
-1. **直线代数。** `Line.lean` 用两组坐标定义 $S$。对角项有 $d+1$ 个，箭头项有 $d$ 个。乘法满足
-   $$
-   (xy)_{ii}=x_{ii}y_{ii},\qquad
-   (xy)_{i+1,i}=x_{i+1,i+1}y_{i+1,i}+x_{i+1,i}y_{ii}.
-   $$
-   代码用 Mathlib 的 `TrivSqZeroExt`，并验证了顶点幂等元、箭的两端与任意两箭乘积为零。
-2. **复形编码。** `Encoding.lean` 定义 $M=\prod_i Q_i$。左作用经第零点，右作用在第 $i$ 项满足
-   $$
-   (m t)_i=m_i t_{ii}+\delta_i(m_{i+1})t_{i+1,i}.
-   $$
-   顶层只有第一项。$\delta^2=0$ 用来验证结合律。再取 $A=S\ltimes M$。`Concrete.lean` 证明 $J^2=0$ 且 $A/J\cong S$。
-3. **实际投射分解。** `Projective.lean` 验证左理想 $Se_i$ 有限生成且投射，右乘箭定义线性微分。证明首项单射、所有中间项正合、增广到第零点的 $B$ 为满射，另处理 $d=0$。
-4. **逐项张量。** `Balance.lean` 和 `TensorResolution.lean` 对任意阿贝尔群证明平衡双加性映射的唯一分解，因而 $Q_i$ 实现 $U\otimes_S Se_i$ 的泛性质。还验证双侧 $B$ 作用和边界相容性。`induced_iff` 证明诱导映射恰为 $\delta_i$。这是对分解上每一项与微分的计算。把这条分解解释为指定 dg 范畴中的导出张量仍需比较定理。
-5. **有限维性与根基。** `Finiteness.lean` 证明
-   $$
-   \dim_k A=(2d+1)\dim_k B+\sum_{i=0}^d\dim_k Q_i.
-   $$
-   `Directed.lean` 从四层秩和各点角同构于域推出 $\operatorname{rad}(B)^4=0$。`Jacobson.lean`、`LineRadical.lean` 用非交换环的实际 Jacobson 根推出 $\operatorname{rad}(S)^5=0$ 及 $\operatorname{rad}(A)^9=0$。
-6. **箭图。** `Corner.lean`、`Quiver.lean`、`Frame.lean` 证明在 $Q_i=0$ 对所有 $i<r$ 成立时，提升的点角保持不变，各顶点本原、两两不等价，组成完备正交族。对 $\operatorname{rad}(A)/\operatorname{rad}(A)^2$ 定义的箭支撑，任意非空有向闭路至少有 $r+1$ 条箭。这是下界，未断言必有闭路。
+### 1. 直线代数
+
+`Line.lean` 用两组坐标定义 $S$。对角项有 $d+1$ 个，箭头项有 $d$ 个。乘法满足
+
+$$
+(xy)_{ii}=x_{ii}y_{ii},\qquad
+(xy)_{i+1,i}=x_{i+1,i+1}y_{i+1,i}+x_{i+1,i}y_{ii}.
+$$
+
+代码用 Mathlib 的 `TrivSqZeroExt`，并验证了顶点幂等元、箭的两端与任意两箭乘积为零。
+
+### 2. 复形编码
+
+`Encoding.lean` 定义 $M=\prod_i Q_i$。左作用经第零点，右作用在第 $i$ 项满足
+
+$$
+(m t)_i=m_i t_{ii}+\delta_i(m_{i+1})t_{i+1,i}.
+$$
+
+顶层只有第一项。结合律的验证使用了 $\delta^2=0$。再取 $A=S\ltimes M$。`Concrete.lean` 证明 $J^2=0$ 且 $A/J\cong S$。
+
+### 3. 实际投射分解
+
+`Projective.lean` 验证左理想 $Se_i$ 有限生成且投射，右乘箭定义线性微分。证明首项单射、所有中间项正合、增广到第零点的 $B$ 为满射，另处理 $d=0$。
+
+### 4. 逐项张量
+
+`Balance.lean` 和 `TensorResolution.lean` 对任意阿贝尔群证明平衡双加性映射的唯一分解，因而 $Q_i$ 实现 $U\otimes_S Se_i$ 的泛性质。还验证双侧 $B$ 作用和边界相容性。`induced_iff` 证明诱导映射恰为 $\delta_i$。这是对分解上每一项与微分的计算。把这条分解解释为指定 dg 范畴中的导出张量仍需比较定理。
+
+### 5. 有限维性与根基
+
+`Finiteness.lean` 证明
+
+$$
+\dim_k A=(2d+1)\dim_k B+\sum_{i=0}^d\dim_k Q_i.
+$$
+
+`Directed.lean` 使用以下假设。基代数 $B$ 有一族有限、完备、两两正交的幂等元 $e_i$，各点角 $e_i B e_i$ 作为环同构于 $k$。顶点的秩取值于 $0,1,2,3$，当 $i\ne j$ 且 $e_i B e_j\ne 0$ 时，顶点 $i$ 的秩严格小于顶点 $j$ 的秩。在这些条件下可得 $\mathrm{rad}(B)^4=0$。`Jacobson.lean`、`LineRadical.lean` 用非交换环的实际 Jacobson 根推出 $\mathrm{rad}(S)^5=0$ 及 $\mathrm{rad}(A)^9=0$。
+
+### 6. 箭图
+
+沿用第 5 节的幂等元族、点角和秩条件。取正整数 $r>0$，假定所有满足 $i<r$ 的层都有 $Q_i=0$。[Quiver.lean](WithMathlib/Quiver.lean) 的 `liftPointEquiv` 用到这个正性条件，证明提升后的点角与对应的基点角同构。[Corner.lean](WithMathlib/Corner.lean) 和 [Frame.lean](WithMathlib/Frame.lean) 给出本原性、两两不等价性和正交完备性。
+
+对 $\mathrm{rad}(A)/\mathrm{rad}(A)^2$ 定义的箭支撑，任意非空有向闭路至少有 $r+1$ 条箭。这是下界，未断言必有闭路。参见 [`Han.finite_structure`](WithMathlib/Assembly.lean)。
 
 ## 复验
 
 使用 `lean-toolchain` 指定的 Lean 4.33.1。完整版本的 Mathlib 目标为 `v4.33.1`，提交号 `0df444a360eaa60ab8c11dca51a86af692955474`。先进入仓库根目录。
+
+**保留原报告。** `verify.py` 会重写当前项目的 `verification.txt`，请在项目副本中运行。它检查 Lean 版本，但不核对实际使用的 Mathlib 提交号。若缓存来自 Git 检出，可用以下命令查看提交号，并与上方的值比对。将示例路径换成实际路径。
+
+```sh
+git -C /path/to/.lake/packages/mathlib rev-parse HEAD
+```
+
+复验完成后，先逐项比对两份报告中 54 个源文件的 SHA-256，再对照 92 个声明的名称和公理列表。不同平台的版本字符串或换行方式可能不同。
 
 **只检查不依赖 Mathlib 的核心**，运行下面一条命令。它只编译根模块 `Han.lean` 和 `Han/`，不含具体代数的主定理。
 
@@ -103,7 +136,7 @@ $$
 lake build
 ```
 
-**已安装匹配的 Mathlib 缓存**，把下方示例路径替换为同时含 `mathlib`、`batteries`、`aesop` 等依赖包目录的路径。要求 `lean` 在 PATH 中，且各包已有 `.lake/build/lib/lean` 缓存。脚本只用 Python 标准库。本次核验在全新目录中使用这个流程，分阶段编译时指定了同一个 `--stage` 目录。
+**已安装匹配的 Mathlib 缓存**，把下方示例路径替换为同时含 `mathlib`、`batteries`、`aesop` 等依赖包目录的路径。要求 `lean` 在 PATH 中，且各包已有 `.lake/build/lib/lean` 缓存。脚本只用 Python 标准库。下面的命令会重新编译全部本地模块，只复用外部依赖的缓存。
 
 ```sh
 python verify.py --packages /path/to/.lake/packages
