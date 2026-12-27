@@ -11,7 +11,7 @@
 [主定理 `Han.canonical_counterexample_if`](WithMathlib/Realisation.lean) 证明了一个蕴含式。**如果列出的输入都能构造出来**，就能同时得到
 
 $$
-\dim_k A < \infty, \qquad \operatorname{l.gldim}(A) = \infty, \qquad HH_n(A)=0 \quad (n>0).
+\dim_k A < \infty, \qquad \mathrm{l.gldim}(A) = \infty, \qquad HH_n(A)=0 \quad (n>0).
 $$
 
 目前尚未给出满足所有前提的实例。下面几项可以分开复核。
