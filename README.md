@@ -1,5 +1,7 @@
 # HanDragon
 
+**简体中文** · [English](README.en.md)
+
 **Han 猜想候选构造的 Lean 4 部分形式化** · [证明说明](PROOFS.md) · [主定理](WithMathlib/Realisation.lean) · [复验记录](verification.txt)
 
 > This is a partial formalization of a proposed square-zero extension construction related to Han’s conjecture. The main theorem is conditional. The geometric input and the derived comparison maps still need to be constructed.
